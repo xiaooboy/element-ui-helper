@@ -109,9 +109,9 @@ export type LocalDocument = Record<string, Record<string, any>>
 
 import CnDocument from './zh-CN'
 import EnDocument from './en-US'
-
+import CnFks from './zh-CN/fks'
 // 统一导出文档
 export const localDocument: LocalDocument = {
   [ExtensionLanguage.en]: EnDocument,
-  [ExtensionLanguage.cn]: CnDocument
+  [ExtensionLanguage.cn]: Object.assign({}, CnDocument, CnFks)
 }

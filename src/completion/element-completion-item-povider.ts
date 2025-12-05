@@ -298,7 +298,7 @@ export class ElementCompletionItemProvider implements CompletionItemProvider<Com
     let tag: TagObject | undefined = this.getPreTag()
     let attr = this.getPreAttr()
 
-    if (!tag || !/^[E|e]l/.test(tag.text || '')) {
+    if (!tag || !/^[E|e]l|[F|f]ks/.test(tag.text || '')) {
       // 如果不是element的标签(E|el开头) 则返回 null 表示没有hover
       return null
     } else if (this.isAttrValueStart(tag, attr)) {
